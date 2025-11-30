@@ -1,0 +1,6 @@
+aws_region = "us-east-1"
+key_name = "my-key-pair"
+my_ip = "105.119.7.252/32"
+bastion_instance_type = "t3.micro"
+web_instance_type = "t3.micro"
+db_instance_type = "t3.small"

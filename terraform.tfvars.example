@@ -1,0 +1,13 @@
+# AWS Configuration
+aws_region = "us-east-1"
+
+# SSH Key Pair 
+key_pair_name = "techcorp-key"
+
+# Public IP 
+my_ip = "105.119.7.252/32"
+
+# Instance Types
+bastion_instance_type = "t3.micro"
+web_instance_type     = "t3.micro"
+db_instance_type      = "t3.small"
